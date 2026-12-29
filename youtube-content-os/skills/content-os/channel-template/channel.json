@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "name": "{{CHANNEL_NAME}}",
+  "handle": "{{HANDLE}}",
+  "channel_id": "",
+  "language": "{{LANGUAGE}}",
+  "timezone": "{{TIMEZONE}}",
+  "topic": "{{TOPIC}}",
+  "tone": "{{TONE}}",
+  "format": {
+    "long": "{{LONG_FORMAT}}",
+    "short": "{{SHORT_FORMAT}}"
+  },
+  "schedule": {
+    "production_start": "10:00",
+    "publish_long": "19:00",
+    "publish_short": "20:00"
+  },
+  "voice": {
+    "provider": "{{VOICE_PROVIDER}}",
+    "voice_id": "{{VOICE_ID}}",
+    "note": "Choose one voice ID and reuse it every time. Do not clone or upload it again."
+  },
+  "visuals": {
+    "provider": "{{VISUAL_PROVIDER}}",
+    "style": "{{VISUAL_STYLE}}"
+  },
+  "banned_expressions": [
+    "guaranteed income",
+    "no matter what",
+    "100%"
+  ],
+  "fact_rules": "Separate fact from inference, and never use a figure you have not verified.",
+  "authorization": {
+    "daily_upload": false,
+    "additional_payments": false
+  }
+}

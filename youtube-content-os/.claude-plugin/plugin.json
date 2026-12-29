@@ -1,0 +1,21 @@
+{
+  "name": "youtube-content-os",
+  "version": "1.0.0",
+  "description": "Turns one idea into a finished YouTube Short or long video: idea search, sourced facts, scored hooks, script, voice, code-made editing, checks and upload text. Publishes only after your yes.",
+  "author": {
+    "name": "Atlas Signal"
+  },
+  "keywords": [
+    "youtube",
+    "youtube-shorts",
+    "youtube-automation",
+    "faceless-youtube",
+    "content-creation",
+    "video-editing",
+    "scriptwriting",
+    "creator-tools"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/atlassignalofficial-eng/youtube-content-os",
+  "repository": "https://github.com/atlassignalofficial-eng/youtube-content-os"
+}

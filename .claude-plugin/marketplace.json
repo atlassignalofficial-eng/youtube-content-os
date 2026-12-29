@@ -1,0 +1,14 @@
+{
+  "name": "youtube-content-os-marketplace",
+  "owner": {
+    "name": "Atlas Signal"
+  },
+  "plugins": [
+    {
+      "name": "youtube-content-os",
+      "source": "./youtube-content-os",
+      "description": "Turns one idea into a finished YouTube Short or long video: idea search, sourced facts, scored hooks, script, voice, code-made editing, checks and upload text. Publishes only after your yes."
+    }
+  ],
+  "description": "YouTube Content OS: an end-to-end content pipeline plugin for any YouTube channel."
+}
